@@ -86,10 +86,10 @@ a.item-link:hover,.resume-contact a:hover,.resume-social-list a:hover {text-deco
   min-height:2.75rem;
 }
 .item-content a,.copyright a {display:inline-block;min-height:1.65rem}
-.case-link {justify-content:center;width:2.75rem;border-radius:.5rem}
-.case-link svg {width:1.3rem;height:1.3rem}
-.case-link:is(:hover,:focus-visible) {background:#e8f4ed}
-.resume-main .item-title:has(.case-link) {column-gap:.2rem}
+.case-link {gap:.14em;text-decoration:none}
+.case-link span {font-size:.92rem;font-weight:500;text-decoration:underline;text-underline-offset:.2em}
+.case-link svg {width:.72em;height:.72em}
+a.case-link:hover {color:#14482f}
 .resume-footer a {padding-inline:.45rem}
 .resume-footer li {vertical-align:middle}
 .resume-social-list .social-label {color:inherit!important}
@@ -247,8 +247,7 @@ a.item-link:hover,.resume-contact a:hover,.resume-social-list a:hover {text-deco
   .resume-aside .resume-skills-list {gap:1mm 3mm}
   .resume-aside h3 {margin-bottom:1mm}
   .resume-wrapper a,.copyright a {min-height:0}
-  .case-link {width:6mm}
-  .case-link svg {width:4mm;height:4mm}
+  .case-link span {font-size:9.5pt}
   .resume-wrapper hr,.resume-intro + hr {margin:3mm 0}
   .resume-footer,.resume-wrapper > hr:last-of-type,.case-doc section:last-of-type {break-after:avoid}
   .footer {font-size:9pt;padding:3mm 0 0!important}
@@ -292,7 +291,7 @@ a.item-link:hover,.resume-contact a:hover,.resume-social-list a:hover {text-deco
         <h2 lang="en" class="text-uppercase resume-section-heading mb-4">Projects</h2>
         <div class="item mb-3" id="entry-coffing" tabindex="-1">
     <div class="item-heading">
-      <h3 class="item-title"><a class="theme-link item-link" href="https://coffing.kr/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab" aria-label="Coffing 서비스">Coffing<svg aria-hidden="true" focusable="false" class="glyph diagonal fa-arrow-up-right-from-square" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3l0 82.7c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 32C35.8 32 0 67.8 0 112L0 432c0 44.2 35.8 80 80 80l320 0c44.2 0 80-35.8 80-80l0-112c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 112c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-320c0-8.8 7.2-16 16-16l112 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 32z"/></svg></a> <a class="case-link" href="#coffing" aria-label="Coffing 자세히보기" title="Coffing 자세히보기"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></h3>
+      <h3 class="item-title"><a class="theme-link item-link" href="https://coffing.kr/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab" aria-label="Coffing 서비스">Coffing<svg aria-hidden="true" focusable="false" class="glyph diagonal fa-arrow-up-right-from-square" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3l0 82.7c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 32C35.8 32 0 67.8 0 112L0 432c0 44.2 35.8 80 80 80l320 0c44.2 0 80-35.8 80-80l0-112c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 112c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-320c0-8.8 7.2-16 16-16l112 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 32z"/></svg></a> <a class="case-link" href="#coffing" aria-label="Coffing 자세히보기"><span>자세히보기</span><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5.5 2.5 5.5 5.5-5.5 5.5"/></svg></a></h3>
       <div class="item-meta text-muted">2026.06 – 2026.12</div>
     </div>
     <div class="item-content">
@@ -306,7 +305,7 @@ a.item-link:hover,.resume-contact a:hover,.resume-social-list a:hover {text-deco
   </div>
 <div class="item mb-3" id="entry-sandol" tabindex="-1">
     <div class="item-heading">
-      <h3 class="item-title"><a class="theme-link item-link" href="https://pf.kakao.com/_pRxlZxb" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab" aria-label="산돌이 카카오톡 채널">산돌이<svg aria-hidden="true" focusable="false" class="glyph diagonal fa-arrow-up-right-from-square" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3l0 82.7c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 32C35.8 32 0 67.8 0 112L0 432c0 44.2 35.8 80 80 80l320 0c44.2 0 80-35.8 80-80l0-112c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 112c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-320c0-8.8 7.2-16 16-16l112 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 32z"/></svg></a> <a class="case-link" href="#sandol" aria-label="산돌이 자세히보기" title="산돌이 자세히보기"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></h3>
+      <h3 class="item-title"><a class="theme-link item-link" href="https://pf.kakao.com/_pRxlZxb" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab" aria-label="산돌이 카카오톡 채널">산돌이<svg aria-hidden="true" focusable="false" class="glyph diagonal fa-arrow-up-right-from-square" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3l0 82.7c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 32C35.8 32 0 67.8 0 112L0 432c0 44.2 35.8 80 80 80l320 0c44.2 0 80-35.8 80-80l0-112c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 112c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-320c0-8.8 7.2-16 16-16l112 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 32z"/></svg></a> <a class="case-link" href="#sandol" aria-label="산돌이 자세히보기"><span>자세히보기</span><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5.5 2.5 5.5 5.5-5.5 5.5"/></svg></a></h3>
       <div class="item-meta text-muted">2021.11 – 2024.12</div>
     </div>
     <div class="item-content">
@@ -323,7 +322,7 @@ a.item-link:hover,.resume-contact a:hover,.resume-social-list a:hover {text-deco
         <h2 lang="en" class="text-uppercase resume-section-heading mb-4">Work Experience</h2>
         <div class="item mb-3" id="entry-innovators" tabindex="-1">
     <div class="item-heading">
-      <h3 class="item-title">더이노베이터스 <a class="case-link" href="#innovators" aria-label="더이노베이터스 자세히보기" title="더이노베이터스 자세히보기"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></h3>
+      <h3 class="item-title">더이노베이터스 <a class="case-link" href="#innovators" aria-label="더이노베이터스 자세히보기"><span>자세히보기</span><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5.5 2.5 5.5 5.5-5.5 5.5"/></svg></a></h3>
       <div class="item-meta text-muted">2025.09 – 2025.12</div>
     </div>
     <div class="item-content">
@@ -337,7 +336,7 @@ a.item-link:hover,.resume-contact a:hover,.resume-social-list a:hover {text-deco
   </div>
 <div class="item mb-3" id="entry-trit" tabindex="-1">
     <div class="item-heading">
-      <h3 class="item-title">오늘의이야기 <a class="case-link" href="#trit" aria-label="오늘의이야기 자세히보기" title="오늘의이야기 자세히보기"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></h3>
+      <h3 class="item-title">오늘의이야기 <a class="case-link" href="#trit" aria-label="오늘의이야기 자세히보기"><span>자세히보기</span><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5.5 2.5 5.5 5.5-5.5 5.5"/></svg></a></h3>
       <div class="item-meta text-muted">2025.07 – 2025.08</div>
     </div>
     <div class="item-content">
