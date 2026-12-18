@@ -155,7 +155,9 @@ a.case-link:hover {color:#14482f}
 .technologies code {font:inherit}
 .technologies .tech-group {text-wrap:balance}
 .technologies strong {font-weight:600}
-.case-doc .metrics span {display:inline-block;max-width:100%}
+.case-doc .metrics span,.store-count,.store-date {display:inline-block;max-width:100%}
+.store-count + .store-count::before {content:"· " / ""}
+.store-date {font-size:.9em}
 .case-nav {display:flex;align-items:center;flex-wrap:wrap;gap:0 1.5rem;font-size:.97rem}
 .case-nav [aria-current] {color:var(--green)}
 .case-end {display:flex;justify-content:space-between;gap:0 .75rem;flex-wrap:wrap}
@@ -206,6 +208,8 @@ a.case-link:hover {color:#14482f}
   .case-doc .metrics span:last-child {margin-top:.35rem;font-size:.9rem;color:var(--bs-secondary-color)}
   .case-doc .technologies br {display:none}
   .case-doc .metrics span {display:block}
+  .store-count + .store-count::before {content:none}
+  .store-count:first-of-type {display:block}
   .case-doc .metrics br,.case-doc .metrics .separator {display:none}
 }
 @media screen and (max-width:359.98px) {
@@ -295,7 +299,8 @@ a.case-link:hover {color:#14482f}
       <div class="item-meta text-muted">2026.06 – 2026.12</div>
     </div>
     <div class="item-content">
-      <p class="mb-2">카페 검색 지도 · 팀장 겸 백엔드 개발자 (3인 팀) · 가입자 852명 (12/17)</p>
+      <p class="mb-2">카페 검색 지도 · 팀장 겸 백엔드 개발자 (3인 팀)<br>
+        <span class="store-count">Google Play 첫 설치 <strong>3,847명</strong></span> <span class="store-count">App Store 최초 다운로드 <strong>184건</strong></span> <span class="text-muted store-date">(12/13 누적)</span></p>
       <ul>
         <li>독서·반려견 동반 등 방문 목적에 맞춰 카페를 찾을 수 있도록 지도 검색 필터 개발</li>
         <li>PostGIS 쿼리를 최적화해 전국 검색 시 태그 필터용 카페 ID 조회 시간을 <strong>573ms에서 27ms로 단축</strong></li>
