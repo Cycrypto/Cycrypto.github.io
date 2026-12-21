@@ -305,50 +305,62 @@ a.case-link:hover {color:#14482f}
 #coffing .cf-intro {padding-top:.65rem}
 #coffing .cf-heading {display:flex;align-items:center;justify-content:space-between;gap:.25rem 1rem;flex-wrap:wrap}
 #coffing h1 {margin:0;font-size:1.48rem}
-#coffing .cf-author {font-size:.94rem;color:var(--bs-secondary-color);font-weight:550;margin:.3rem 0 .8rem}
-#coffing .cf-desc {margin:0 0 1rem}
-#coffing .cf-stats {display:grid;grid-template-columns:repeat(3,1fr);text-align:center;margin:1.25rem 0 0;padding:.9rem 0;background:#eff7f2}
-#coffing .cf-stats > div + div {border-left:1px solid #ccdfd4}
-#coffing .cf-stats dt {font-weight:500;font-size:.88em;color:#476255}
-#coffing .cf-stats dd {font-weight:700;color:var(--green);font-size:1.24em;margin:0;line-height:1.45}
-#coffing .cf-title {text-wrap:pretty}
+#coffing .cf-author {font-size:.94rem;color:var(--bs-secondary-color);font-weight:550;margin:.3rem 0 .8rem;text-wrap:pretty}
+#coffing .cf-desc {margin:0 0 1rem;font-size:1.09rem;line-height:1.68;text-wrap:balance}
+#coffing .cf-title {text-wrap:balance}
 #coffing .cf-group {margin-top:2.35rem}
 #coffing .cf-group h2 {color:var(--green);font-size:1.27rem;font-weight:700;letter-spacing:-.018em;margin:0 0 1.15rem;padding-bottom:.58rem;border-bottom:2px solid #92b7a6}
 #coffing .cf-entry + .cf-entry {border-top:1px solid #e0e8e4;margin-top:1.22rem;padding-top:1.22rem}
 #coffing h3 {display:flex;align-items:baseline;gap:.4rem .6rem;margin:0 0 .6rem;font-size:1.07rem;color:#223d34;font-weight:700;line-height:1.5;letter-spacing:-.014em}
 #coffing .cf-num {color:var(--green);margin-right:.14rem}
-#coffing .cf-date {color:var(--bs-secondary-color);font-weight:500;font-size:.86rem;white-space:nowrap;margin-left:auto}
+#coffing .cf-date {color:var(--bs-secondary-color);font-weight:500;font-size:.86rem;white-space:nowrap;margin-left:auto;padding-left:.35rem}
 #coffing .cf-entry li::marker {color:#62967e}
 #coffing code {background:#edf3ef;padding:.02em .18em}
-#coffing .cf-joint {background:#eff7f2;border-left:3px solid var(--green);padding:1rem 1.2rem;margin:1.6rem 0 1.1rem;color:#214438}
-#coffing .cf-joint strong {color:#14583e;white-space:nowrap}
 @media screen and (max-width:767.98px) {
   #coffing .cf-heading {display:block}
   #coffing h1 {font-size:1.24rem;text-wrap:balance}
-  #coffing .cf-author {margin-top:0;text-wrap:balance}
-  #coffing .cf-stats {font-size:.86rem;padding:.75rem 0}
-  #coffing .cf-stats dd {font-size:1.14em}
+  #coffing .cf-author {margin-top:0}
   #coffing .cf-group h2 {font-size:1.14rem}
   #coffing h3 {font-size:1.025rem;gap:.3rem .6rem}
-  #coffing .cf-joint {padding:.85rem}
-  #coffing .cf-joint strong {white-space:normal}
 }
+#coffing .cf-desc strong {color:#194e3f}
+#coffing .cf-entry li {text-wrap:pretty}
+#coffing .cf-entry li strong {color:#1b5641}
+#coffing .cf-entry li.cf-result {list-style:none;display:flex;align-items:baseline;gap:.72em;margin-top:.67em;margin-left:-1.05em;padding:0;color:#253f37}
+#coffing .cf-result-label {display:inline-block;align-self:flex-start;flex:none;line-height:1.55;font-size:.85em;font-weight:700;letter-spacing:.02em;color:#16563f;background:#e4f2eb;border-radius:4px;margin-top:.12em;padding:.05em .49em}
+@media screen and (max-width:575.98px) {
+  #coffing .cf-author {font-size:.875rem;margin-top:.1rem}
+  #coffing .cf-title {line-height:1.48}
+  #coffing .cf-entry + .cf-entry {margin-top:1rem;padding-top:1rem}
+  #coffing .cf-date {font-size:.8rem}
+  #coffing .cf-entry li.cf-result {display:block;margin-left:-1.03em}
+  #coffing .cf-result-label {margin-right:.55em;vertical-align:1px}
+}
+
+@page coffing { @bottom-left {content:"박준하    /    Coffing";font:9pt "Pretendard Variable",sans-serif;color:#4e655d} @bottom-right {content:counter(page) "   /   " counter(pages);font:9pt sans-serif;color:#4e655d} }
 @media print {
-  #coffing {line-height:1.4;font-size:10pt}
+  #coffing:target {page:coffing}
+  #coffing > div:first-child,#coffing > hr {display:none!important}
+  #coffing {font-size:10.85pt;line-height:1.55}
   #coffing .cf-intro {padding:1.5mm 0 0!important}
   #coffing .cf-heading a {font-size:9.5pt}
   #coffing h1 {font-size:15pt;margin-bottom:0!important}
-  #coffing .cf-stats {margin:2mm 0;padding:1.5mm 0}
+  #coffing .cf-author {font-size:10pt;margin-bottom:2.5mm}
+  #coffing .cf-desc {font-size:11.5pt;line-height:1.51;margin-bottom:1mm}
   #coffing .cf-date {font-size:8.5pt}
-  #coffing .cf-group-2 .cf-entry:nth-of-type(5),#coffing .cf-group-4 {break-before:page;margin-top:0;padding-top:0;border:0}
-  #coffing .cf-group {break-inside:auto;margin:0;padding:3mm 0 0!important}
-  #coffing .cf-group h2 {font-size:12pt;margin-bottom:2.3mm;padding-bottom:1mm}
-  #coffing h3 {font-size:10.8pt;margin-bottom:.9mm;gap:1mm 2.3mm}
+  #coffing .cf-group {break-inside:auto;margin:0;padding:5mm 0 1.5mm!important}
+  #coffing .cf-group h2 {font-size:12.6pt;margin-bottom:3mm;padding-bottom:1mm}
+  #coffing h3 {font-size:11.4pt;margin-bottom:1.3mm;gap:1mm 2.3mm}
   #coffing .cf-entry {break-inside:avoid}
-  #coffing .cf-entry + .cf-entry {margin-top:1.6mm;padding-top:1.6mm}
-  #coffing li+li {margin-top:.55mm}
-  #coffing .cf-joint {margin:3mm 0 2mm;padding:2mm 3mm;break-inside:avoid}
-  #coffing .cf-joint {break-after:avoid}
+  #coffing .cf-entry + .cf-entry {margin-top:3.3mm;padding-top:3.3mm}
+  #coffing li+li {margin-top:1mm}
+  #coffing .cf-entry li.cf-result {margin-top:1.95mm}
+  #coffing .cf-result-label {print-color-adjust:exact}
+  #coffing #work-05 {break-before:page;border:0;margin-top:0;padding-top:2mm}
+  #coffing #work-05,#coffing .cf-group-3,#coffing .cf-group-4 {font-size:10.6pt;line-height:1.48}
+  #coffing :is(.cf-group-3,.cf-group-4) {padding-top:4.6mm!important}
+  #coffing :is(.cf-group-3,.cf-group-4) .cf-entry + .cf-entry {margin-top:2.9mm;padding-top:2.9mm}
+  #coffing :is(.cf-group-3,.cf-group-4) h2 {margin-bottom:2.6mm}
 }
 </style>
 </head>
@@ -574,192 +586,93 @@ a.case-link:hover {color:#14482f}
   <hr>
   <header class="cf-intro">
     <div class="cf-heading">
-      <h1 id="heading-coffing" class="resume-section-heading">Coffing · 방문 목적별 카페 검색 지도</h1>
+      <h1 id="heading-coffing" class="resume-section-heading">커핑(COFFING) · 취향과 <span class="d-inline-block" style="font:inherit">방문 목적을</span> 이해하는 AI 카페 탐색 서비스</h1>
       <a class="theme-link" href="https://coffing.kr/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">coffing.kr<svg aria-hidden="true" focusable="false" class="glyph diagonal fa-arrow-up-right-from-square" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3l0 82.7c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 32C35.8 32 0 67.8 0 112L0 432c0 44.2 35.8 80 80 80l320 0c44.2 0 80-35.8 80-80l0-112c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 112c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-320c0-8.8 7.2-16 16-16l112 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 32z"/></svg></a>
     </div>
-    <p class="cf-author"><strong>2026.06 – 2026.12</strong> · AI·SW마에스트로 17기 · 3인 팀 · 팀장 박준하</p>
-    <p class="cf-desc">방문 목적과 분위기를 조합해 카페를 찾는 지도 서비스입니다. 첫 출시 범위를 정하고 지도·검색 화면, 백엔드 API와 데이터 수집·검수 도구를 개발했습니다. 출시 후에는 사용자 행동 분석과 장애 대응을 맡았습니다.</p>
-    <dl class="cf-stats" aria-label="Coffing 서비스 규모">
-      <div><dt>공개 카페</dt><dd>6,351곳</dd></div>
-      <div><dt>가입자</dt><dd>852명</dd></div>
-      <div><dt>리뷰 적재</dt><dd>324만 건</dd></div>
-    </dl>
+    <p class="cf-author"><strong>2026.06 – 2026.12</strong> · AI·SW마에스트로 17기 <span class="d-inline-block">· 3인 팀 · 팀장 박준하</span> <span class="d-inline-block"><span class="d-inline-block" title="12/13까지 Google Play 일별 새 사용자 합계">· Google Play 새 사용자 3,847명</span> <span class="d-inline-block" title="12/17 확인">· 가입자 852명</span></span></p>
+    <p class="cf-desc">초기 출시 범위를 설정해 <strong><span class="d-inline-block">웹·iOS·Android</span> 정식 버전을 출시</strong>하고, 지도 탐색과 검색 성능의 병목을 클라이언트부터 <span class="d-inline-block">DB까지</span> 직접 해결했습니다. 이를 뒷받침하는 리뷰 수집·추천 발행 파이프라인을 구축하고, OTA 배포·모니터링·장애 복구 등 운영 전반을 담당했습니다.</p>
   </header>
   <section class="cf-group cf-group-1" aria-labelledby="cf-title-1">
-    <h2 id="cf-title-1">Ⅰ. 기획과 제품 의사결정</h2>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">01.</span> 첫 출시 범위 조정과 웹·iOS·Android 정식 출시</span> <span class="cf-date">9~10월</span></h3>
+    <h2 id="cf-title-1">Ⅰ. 제품 방향 설정과 빠른 배포</h2>
+    <div class="cf-entry" id="work-01">
+      <h3><span class="cf-title"><span class="cf-num">01.</span> 초기 출시 범위 축소와 방문 목적별 탐색 확장</span> <span class="cf-date">9~11월</span></h3>
       <ul>
-        <li>원두 비교·홈커핑 등 111개 화면을 별도 브랜치로 옮기고, 탐색과 방문 준비에 필요한 <strong><span class="d-inline-block">3개 탭·60개 화면</span></strong>으로 출시 범위 축소</li>
-        <li>App Store 심사에서 반려된 길찾기 기능에 지도 앱 선택지를 추가해 재심사 통과</li>
+        <li>10월 출시를 앞두고 첫 버전의 범위를 카페 탐색과 방문 준비로 한정. 원두 비교와 홈커핑은 별도 브랜치로 분리하고 <span class="d-inline-block">지도·기여·마이페이지</span> 세 탭으로 재구성해 화면 수를 <strong><span class="d-inline-block">171개에서 60개로</span> 축소</strong></li>
+        <li>출시 후 방문 목적과 시설 조건을 조합하는 지도 필터를 추가하고 AI 검색을 연동</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span><strong>10월에 <span class="d-inline-block">웹·iOS·Android</span> 정식 출시</strong>. 출시 이후 방문 목적과 시설 조건 중심으로 탐색 경험 확장</span></li>
       </ul>
     </div>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">02.</span> 방문 목적과 분위기를 조합하는 카페 검색 설계</span> <span class="cf-date">10~11월</span></h3>
+    <div class="cf-entry" id="work-02">
+      <h3><span class="cf-title"><span class="cf-num">02.</span> OTA 배포 체계 구축 및 일반·AI 검색 당일 분리</span> <span class="cf-date">10~11월</span></h3>
       <ul>
-        <li>커피 애호가에서 국내외 일반 방문자로 대상을 넓혀, 원두 취향 대신 독서·반려견 동반 등 방문 목적과 매장 분위기로 검색하도록 변경</li>
-        <li>앱 화면과 카페·메뉴 정보, 검색 결과를 한국어·영어·일본어·중국어로 제공</li>
-      </ul>
-    </div>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">03.</span> 외부 디자이너와의 협업 및 팀 개발 절차 정립</span> <span class="cf-date">7~9월</span></h3>
-      <ul>
-        <li>사용자 역할별 시나리오 22개와 예외 상황을 정리해 외부 디자이너와 협업하고 와이어프레임에 맞춰 화면 재구성</li>
-        <li>기능 명세와 구현 계획을 먼저 작성하도록 팀 절차를 정하고 PR 검토 기준과 코딩 에이전트의 작업 범위를 문서화</li>
-      </ul>
-    </div>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">04.</span> 카페 평가와 추천 정책 설계</span> <span class="cf-date">8~11월</span></h3>
-      <ul>
-        <li>방문자 수를 제외하고 메뉴와 리뷰에서 확인한 원두 구성, 추출 방식, 커피 대회 수상 이력으로 카페 평가</li>
-        <li>추천 글의 맥락을 분석해 커핑픽과 커뮤니티픽의 선정 기준을 구분하고 지도·목록·검색에 동일하게 적용</li>
+        <li>앱 버전과 빌드가 일치하는 번들만 적용하고, 30초 안에 정상 실행이 확인되지 않으면 이전 번들로 복구하도록 팀과 함께 OTA 구조 설계. iOS 배포 전 OTA 설정과 서명 검증 키를 검사하는 절차를 추가하고 운영 배포 담당</li>
+        <li>카페명 입력 후 검색 제안이 뜨기 전에 검색 버튼을 누르면 AI 검색이 실행된다는 제보 확인. 검색 버튼은 일반 검색을 실행하도록 바꾸고, 제안 목록에 <span class="d-inline-block">‘AI 검색으로 찾기’</span> 항목을 별도로 추가</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>운영 환경에 <strong><span class="d-inline-block">OTA 번들 57개</span></strong> 배포. 검색 경로를 분리한 수정본은 <strong>제보 확인 당일 iOS·Android에 반영</strong></span></li>
       </ul>
     </div>
   </section>
   <section class="cf-group cf-group-2" aria-labelledby="cf-title-2">
-    <h2 id="cf-title-2">Ⅱ. 백엔드 아키텍처와 검색 성능</h2>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">05.</span> PostgreSQL·PostGIS 스키마 4종 비교</span> <span class="cf-date">7월</span></h3>
+    <h2 id="cf-title-2">Ⅱ. 지도 탐색 UX와 검색 성능</h2>
+    <div class="cf-entry" id="work-03">
+      <h3><span class="cf-title"><span class="cf-num">03.</span> 전국 지도 필터의 카페 수 집계 최적화</span> <span class="cf-date">11월</span></h3>
       <ul>
-        <li>원두와 메뉴의 관계를 네 가지 구조로 모델링하고 <code>EXPLAIN ANALYZE</code>로 조회 시간 측정. 저장 공간과 참조 무결성도 비교</li>
-        <li>50개 조건에서 평균 조회 시간이 <strong>1.442ms</strong>로 가장 짧았던 V3를 초기 API 명세에 반영</li>
+        <li>전국 범위에서 공통 실행 계획을 사용하면 후보 조회가 느려지는 현상 확인. 지도 범위에 맞춰 실행 계획을 다시 세우도록 PostgreSQL의 후보 조회 함수에만 <code>force_custom_plan</code> 적용</li>
+        <li>필터를 바꿀 때마다 리뷰를 다시 읽지 않도록 태그별로 유효한 근거가 있는지 미리 계산해 캐시에 저장. 원문이나 근거가 바뀌면 DB 트리거로 카페별 잠금을 걸고 동일 트랜잭션에서 해당 카페의 캐시만 갱신</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>동일한 전국 데이터에서 후보 조회 시간을 <strong><span class="d-inline-block">573ms에서 27ms로</span> 단축</strong>. 실시간 집계와 캐시 기반 집계를 대조한 결과, 카페·태그 매핑 <strong><span class="d-inline-block">28,497건</span> 모두 일치</strong></span></li>
       </ul>
     </div>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">06.</span> Spring Boot 서버의 의존 구조 개선</span> <span class="cf-date">8월</span></h3>
+    <div class="cf-entry" id="work-04">
+      <h3><span class="cf-title"><span class="cf-num">04.</span> 지도 추천 목록 페이징 개선 및 핀 이미지 전송량 절감</span> <span class="cf-date">8~10월</span></h3>
       <ul>
-        <li>초기 Spring Boot 서버의 순환 의존을 끊기 위해 컨트롤러 17개를 기능별로 재배치하고 JDBC·JPA·Redis 접근 코드를 어댑터로 분리</li>
-        <li>Gradle로 패키지 간 의존 규칙을 자동 검사하도록 구성</li>
+        <li>지도를 축소하면 상위 200곳에서 끊기던 추천 목록을 30곳씩 조회하도록 개편. 점수와 거리가 같을 때도 중복·누락 없이 다음 페이지를 조회하도록 카페 ID까지 포함한 복합 커서 적용</li>
+        <li>지도 핀에 원본 사진을 그대로 전송하지 않도록 서버에서 <span class="d-inline-block">128×128</span> 크기로 변환한 뒤 Cloudflare에 캐시</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>상위 200곳 제한 없이 전체 추천 목록 탐색 지원. 동일한 핀 사진 한 장의 전송량을 <strong><span class="d-inline-block">483KB에서 4.3KB로</span> <span class="d-inline-block">약 99% 절감</span></strong>하고, 사진 응답 시간을 캐시 미적중 시 <span class="d-inline-block">0.50~0.86초</span>에서 <strong>적중 시 <span class="d-inline-block">0.14~0.22초</span></strong>로 단축</span></li>
       </ul>
     </div>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">07.</span> 지도 범위별 카페 조회와 마커 표시 개선</span> <span class="cf-date">8~10월</span></h3>
+    <div class="cf-entry" id="work-05">
+      <h3><span class="cf-title"><span class="cf-num">05.</span> 필터 연속 변경 시 발생한 지도 핀 소실·선택 오류 해결</span> <span class="cf-date">11월</span></h3>
       <ul>
-        <li>Supabase 전환 후 지도 범위별 조회 RPC를 개발하고, 추천순 조회 제한으로 카페 수가 200곳에 고정되던 문제 해결</li>
-        <li>네이버 지도에 사진 핀과 클러스터를 연동하고 확대 단계별 클러스터 캐시와 30곳 단위 페이징 적용</li>
-      </ul>
-    </div>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">08.</span> 서비스와 수집·분석 스키마 분리</span> <span class="cf-date">9~10월</span></h3>
-      <ul>
-        <li>추천 API에서 수집·분석 테이블에 대한 직접 참조를 제거하고, 검증 후 서비스 스키마에 발행한 결과만 조회하도록 변경</li>
-        <li>도메인별 SQL 선언과 배포된 DB 스키마의 차이를 CI에서 자동 검사</li>
-      </ul>
-    </div>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">09.</span> 지도 핀 사진 한 장의 전송량 99% 절감</span> <span class="cf-date">9월</span></h3>
-      <ul>
-        <li>Supabase로 지도 핀 사진을 128×128 크기로 변환해 동일 사진의 전송량을 <strong><span class="d-inline-block">483KB에서 4.3KB로</span> 절감</strong></li>
-        <li>표본 사진의 응답 시간은 Cloudflare 캐시 미적중 시 <span class="d-inline-block">0.50–0.86초</span>, 적중 시 <strong><span class="d-inline-block">0.14–0.22초</span></strong>로 측정</li>
-      </ul>
-    </div>
-    <p class="cf-joint">실행 계획 최적화와 태그 근거 캐시를 함께 적용해, 전국에서 필터 조건에 맞는 카페 수를 집계하는 운영 API의 응답 시간을 <strong>4.86초에서 <span class="d-inline-block">0.314–0.383초로</span> 단축</strong></p>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">10.</span> 지도 범위에 맞춰 PostgreSQL 실행 계획 최적화</span> <span class="cf-date">11월</span></h3>
-      <ul>
-        <li>리뷰에서 추출한 방문 조건을 8개 주제·36개 항목으로 분류해 복수 조건 지도 필터 구현</li>
-        <li>후보 조회 함수에만 <code>force_custom_plan</code>을 적용해 지도 범위별로 실행 계획을 다시 세우도록 변경. 같은 전국 데이터에서 카페 ID 조회 시간을 <strong><span class="d-inline-block">573ms에서 27ms로</span> 단축</strong></li>
-      </ul>
-    </div>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">11.</span> 태그 근거가 바뀐 카페만 캐시 갱신</span> <span class="cf-date">11월</span></h3>
-      <ul>
-        <li>리뷰 원문이나 태그 근거가 바뀔 때만 유효성을 검사하도록 변경. DB 트리거가 카페별로 잠금을 걸고 같은 트랜잭션에서 캐시를 갱신하며, 공개 여부와 필터 조합은 조회 시 계산</li>
-        <li>개발·운영 환경에서 각각 같은 스냅샷으로 기존 계산 결과와 캐시를 양방향 대조해 <strong>카페·태그 매핑 <span class="d-inline-block">28,497건</span></strong>이 모두 일치함을 확인</li>
-      </ul>
-    </div>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">12.</span> 카페 상세 API v2 설계와 배포</span> <span class="cf-date">12월</span></h3>
-      <ul>
-        <li>응답 형식이 바뀔 때마다 DB 함수를 고치는 부담을 줄이려 조회·정렬은 SQL에 남기고 응답 생성과 오류 처리를 Go로 분리</li>
-        <li>기존 앱과의 호환을 위해 v1 Supabase RPC를 유지하고 Kong에서 <code>/v2/</code> 요청만 Go 서버로 전달하도록 운영 환경에 배포</li>
+        <li>필터를 연달아 바꿀 때 새 핀이 사라지거나 선택되지 않는 현상 재현. 같은 카페의 핀이 다시 표시된 뒤에도 이전 핀의 삭제 작업과 터치 이벤트가 처리되는 경쟁 조건 확인</li>
+        <li>지도 SDK에서 뒤늦게 도착한 이벤트는 대상이 현재 지도에 등록된 핀과 일치할 때만 처리. 웹은 핀 객체, Android는 지도 식별자와 핀 객체, iOS는 핀을 추가할 때마다 부여한 새 ID로 이전 핀과 구분</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span><strong><span class="d-inline-block">웹·iOS·Android</span>에 수정본을 긴급 배포</strong>해 핀 소실과 터치 오동작 해소. 필터를 연달아 바꾼 뒤 마지막 조건에 맞는 핀만 남고 선택 시 카페 카드가 열리는지 검증하는 회귀 테스트 추가</span></li>
       </ul>
     </div>
   </section>
   <section class="cf-group cf-group-3" aria-labelledby="cf-title-3">
-    <h2 id="cf-title-3">Ⅲ. 데이터 수집과 처리</h2>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">13.</span> 전국 카페 메뉴·사진·리뷰 수집기 통합</span> <span class="cf-date">7~9월</span></h3>
+    <h2 id="cf-title-3">Ⅲ. 데이터 파이프라인과 발행 정합성</h2>
+    <div class="cf-entry" id="work-06">
+      <h3><span class="cf-title"><span class="cf-num">06.</span> 중단 후 재개와 중복 저장 방지를 위한 리뷰 ETL 파이프라인 구축</span> <span class="cf-date">7~9월 · 11월</span></h3>
       <ul>
-        <li>카페별 작업 대기열, 진행률 표시, 중단 후 재개 방식과 메뉴판 OCR 검수 절차 설계</li>
-        <li>리뷰 표본을 점검한 뒤 전국 수집을 실행해 <strong>카페 5,344곳의 리뷰 <span class="d-inline-block">3,248,064건</span></strong>을 PostgreSQL에 적재</li>
+        <li>리뷰가 일부만 수집돼도 완료 처리되던 문제를 해결하기 위해 카페별 진행 상태를 SQLite에 기록하고, 미완료 작업만 마지막 저장 지점부터 재개하도록 구성</li>
+        <li>증분 재수집 단계에서는 불필요한 이력이 쌓이지 않도록 작성자의 리뷰 수와 영상 주소를 본문 변경 판단에서 제외. 응답 유실로 인한 재전송에 대비해 멱등키를 도입하고, 요청 키와 리뷰 ID 순으로 잠금을 걸어 원본과 변경 이력을 단일 트랜잭션으로 저장</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>전국 <strong><span class="d-inline-block">카페 5,344곳</span>의 <span class="d-inline-block">리뷰 324만 건</span></strong>을 PostgreSQL에 적재. 로컬에서 동일 요청을 동시에 보내도 원본·변경 이력 <strong>각 1건만 저장</strong>. 처리 단계별 9개 지점에서 프로세스를 강제 종료한 뒤 재전송해도 <strong>중복·유실 0건</strong> 확인</span></li>
       </ul>
     </div>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">14.</span> 리뷰 수집 시 중복 저장 방지와 장애 복구 검증</span> <span class="cf-date">11월</span></h3>
+    <div class="cf-entry" id="work-07">
+      <h3><span class="cf-title"><span class="cf-num">07.</span> 추천 순위를 다시 계산하는 동안에도 기존 목록을 제공하는 발행 구조 구축</span> <span class="cf-date">9~10월</span></h3>
       <ul>
-        <li>재전송을 식별하도록 수집기의 SQLite에 멱등키를 저장. 서버에서 요청 키와 리뷰 ID 순으로 잠금을 걸고 원본·상태·변경 이력·응답을 단일 트랜잭션으로 처리</li>
-        <li>동일 요청을 동시에 보내 원본과 변경 이력이 <strong>각 1건씩만 저장</strong>됨을 확인. <strong>9개 지점</strong>에서 각각 프로세스를 강제 종료한 뒤 재전송해 중복 없이 복구됨을 검증</li>
-        <li>온프레미스 수집 서버에 배포하고 개발 DB에서 리뷰 적재와 변경 판정 검증</li>
-      </ul>
-    </div>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">15.</span> 카페별 쇼츠 매칭과 앱 내 재생</span> <span class="cf-date">9~11월</span></h3>
-      <ul>
-        <li>장소 ID·공식 계정·영상 제목과 설명을 대조해 무관한 영상을 걸러내고 <strong>카페 785곳의 승인 쇼츠 4,313건</strong>을 운영 DB에 반영</li>
-        <li>카페 상세 API에 쇼츠를 연결하고 iOS WebView에서 YouTube 영상이 재생되지 않던 문제 해결</li>
-      </ul>
-    </div>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">16.</span> 66개 권역으로 수집 확대 및 카페 변경 이력 추적</span> <span class="cf-date">11~12월</span></h3>
-      <ul>
-        <li>검색어당 350곳 제한을 지도 영역 분할과 중복 제거로 보완. 성수에서 검증 후 66개 권역으로 넓혀 개발 DB의 공개 카페를 <strong>6,348곳에서 17,591곳으로 확대</strong>하고 롤백 검증</li>
-        <li>폐업·이전을 추적할 카페의 <strong>98.8%</strong>에 네이버 장소 ID를 연결하고 개발 DB의 변경 전후 값을 비교하는 검수 화면 개발</li>
+        <li>분석 테이블의 구조 변경이나 순위 재계산이 추천 API에 영향을 주지 않도록 서비스 조회용 테이블 분리. 새 추천 목록에서 카페 누락·중복을 검사한 뒤 단일 트랜잭션으로 기존 목록 교체</li>
+        <li>이전 순위와 새 순위가 섞이지 않도록 페이지 요청마다 발행 시각을 비교하고, 발행 시각이 바뀌면 첫 페이지부터 다시 조회</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>순위 재계산 중에도 운영 추천 API는 <strong>마지막으로 발행한 목록을 제공</strong>. 분석 스키마명을 변경한 DB 테스트에서도 조회가 정상 동작하고, 누락·중복이 있는 목록의 발행을 차단한 뒤에도 기존 순위가 유지됨을 확인</span></li>
       </ul>
     </div>
   </section>
   <section class="cf-group cf-group-4" aria-labelledby="cf-title-4">
-    <h2 id="cf-title-4">Ⅳ. 인프라와 서비스 운영</h2>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">17.</span> Apple 인증 토큰 폐기 실패 시 탈퇴 절차 재개</span> <span class="cf-date">10월</span></h3>
+    <h2 id="cf-title-4">Ⅳ. 모니터링과 장애 대응</h2>
+    <div class="cf-entry" id="work-08">
+      <h3><span class="cf-title"><span class="cf-num">08.</span> Grafana 기반 카페 탐색 계측 정비 및 API 상태 모니터링</span> <span class="cf-date">11월</span></h3>
       <ul>
-        <li>네트워크나 Apple 서버 오류로 토큰 폐기에 실패하면 탈퇴를 보류하고, 앱에 발급한 영수증으로 중단된 단계부터 재개하도록 구현</li>
+        <li>검색과 카페 상세 화면의 체류 시간이 지도에 합산되던 문제를 해결하기 위해 최상단 화면을 기준으로 체류 시간을 분리해 기록. 기기별로 당일 첫 검색 이후 카페 상세 화면을 열었는지 집계</li>
+        <li>Grafana에서 검색 이용률과 검색 후 상세 조회율을 추적. 로그 수신 지연, API 오류율, p95 응답 시간은 별도로 모니터링</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>화면이 겹칠 때 발생하던 체류 시간 집계 오류를 바로잡고, <strong>탐색 전환과 API 상태를 상시 모니터링하는 체계 구축</strong></span></li>
       </ul>
     </div>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">18.</span> 모바일 앱과 웹 번들의 배포 경로 분리</span> <span class="cf-date">10~11월</span></h3>
+    <div class="cf-entry" id="work-09">
+      <h3><span class="cf-title"><span class="cf-num">09.</span> 서버 이전 중 중단된 운영 API 복구 주도</span> <span class="cf-date">11월</span></h3>
       <ul>
-        <li>스토어 심사가 필요한 네이티브 변경과 기존 앱에 호환되는 웹 변경을 구분해 서명된 <strong>OTA 번들 57개</strong>를 운영 환경에 배포</li>
-        <li>DB 변경이 포함된 경우에만 마이그레이션을 재검사하도록 CI 실행 조건을 조정</li>
-      </ul>
-    </div>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">19.</span> 서버 이전 중 중단된 서비스 복구 주도</span> <span class="cf-date">11월</span></h3>
-      <ul>
-        <li>신규 서버가 연결되지 않아 기존 AWS 환경 복구를 주도하고 <strong>점검 요청 후 8분 만에 운영 API가 정상 응답</strong>하는 것을 확인</li>
-        <li>지도와 관리자 화면, DB 쓰기, 로그 수집의 정상 동작을 확인하고 변경된 네트워크에 맞춰 VPN 접속 경로 정비</li>
-      </ul>
-    </div>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">20.</span> 빠른 필터 변경 시 지도 핀 갱신 오류 수정</span> <span class="cf-date">11월</span></h3>
-      <ul>
-        <li>이전 핀의 제거 작업과 터치 콜백이 새 핀에 간섭하는 문제를 재현. 웹·iOS·Android에서 갱신 순서를 조정하고 이전 핀의 콜백을 무시하도록 수정</li>
-        <li>Android 실기기에서 핀 복귀와 터치를, iPhone에서 지도와 핀 표시를 검증한 뒤 긴급 배포</li>
-      </ul>
-    </div>
-  </section>
-  <section class="cf-group cf-group-5" aria-labelledby="cf-title-5">
-    <h2 id="cf-title-5">Ⅴ. 모니터링과 제품 개선</h2>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">21.</span> 화면별 체류 시간 계측 오류 수정과 대시보드 통합</span> <span class="cf-date">8~11월</span></h3>
-      <ul>
-        <li>검색창과 상세 화면에서 보낸 시간이 지도에 누적되지 않도록 최상단 화면 기준으로 집계</li>
-        <li>앱 버전별 검색·필터·상세 지표를 정리해 Grafana 대시보드를 <strong>6개에서 4개로 통합</strong></li>
-        <li>초기 Spring 서버에서 요청 ID로 로그를 추적하고 Prometheus로 응답 지연을 모니터링하도록 구성</li>
-      </ul>
-    </div>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">22.</span> 광고 소재별 설치당 비용 비교와 유입 경로 분석</span> <span class="cf-date">11월</span></h3>
-      <ul>
-        <li>같은 일예산으로 Android 광고 두 편을 동시 비교. 설치당 비용은 방문 상황 영상 <strong>1,149원</strong>, 검색 시연 영상 <strong>776원</strong>으로, 비용이 <strong>32.4% 낮은</strong> 검색 시연 영상에 예산 집중</li>
-        <li>Airbridge에서 Android 설치 누락을 확인해 비용 비교에는 Meta 집계를 사용. 예산 조정 후 해당 광고를 거쳐 카페 상세 화면을 연 사용자 <strong>120명</strong>을 Airbridge에서 확인</li>
-      </ul>
-    </div>
-    <div class="cf-entry">
-      <h3><span class="cf-title"><span class="cf-num">23.</span> 일반 검색과 AI 검색의 실행 경로 분리</span> <span class="cf-date">11월</span></h3>
-      <ul>
-        <li>카페명을 입력한 뒤 실시간 제안이 뜨기 전에 검색 버튼을 누르면 AI 검색으로 넘어간다는 제보 확인</li>
-        <li>검색 버튼은 일반 검색으로 바꾸고 제안 목록에 <span class="d-inline-block">‘AI 검색으로 찾기’</span>를 따로 추가해 <strong>당일 iOS·Android에 OTA 배포</strong></li>
+        <li>신규 서버의 터널이 연결되기 전에 기존 AWS 서비스가 중단돼 운영 API가 503을 반환. 기존 EC2와 RDS가 가동 중임을 확인하고 서버 이전을 보류한 뒤 AWS 환경 복구 결정</li>
+        <li>DB 읽기 전용 모드를 해제하고 기존 터널을 다시 연결. Cloudflare의 점검용 503 응답을 해제해 기존 API 경로로 라우팅 복원</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>장애 대응 착수 후 <strong>약 8분 만에 운영 API 복구</strong>. 복구 직후 지도 조회와 필터 적용이 이상 없이 동작함을 확인</span></li>
       </ul>
     </div>
   </section>
