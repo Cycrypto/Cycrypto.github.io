@@ -819,31 +819,31 @@ a.case-link:hover {color:#14482f}
       <div class="sandol-links"><a class="theme-link" href="https://pf.kakao.com/_pRxlZxb" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">카카오톡 채널<svg aria-hidden="true" focusable="false" class="glyph diagonal fa-arrow-up-right-from-square" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3l0 82.7c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 32C35.8 32 0 67.8 0 112L0 432c0 44.2 35.8 80 80 80l320 0c44.2 0 80-35.8 80-80l0-112c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 112c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-320c0-8.8 7.2-16 16-16l112 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 32z"/></svg></a> <a class="theme-link" href="https://github.com/teamSANDOL" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">GitHub<svg aria-hidden="true" focusable="false" class="glyph diagonal fa-arrow-up-right-from-square" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3l0 82.7c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 32C35.8 32 0 67.8 0 112L0 432c0 44.2 35.8 80 80 80l320 0c44.2 0 80-35.8 80-80l0-112c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 112c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-320c0-8.8 7.2-16 16-16l112 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 32z"/></svg></a></div>
     </div>
     <p class="cf-author"><strong>2021.11 – 2024.12</strong> · 6인 팀 · <span>백엔드 개발 및 팀장 박준하</span> <span>· 누적 친구 약 <strong>7,000명</strong></span></p>
-    <p class="cf-desc">학식과 교통 정보를 제공하는 챗봇에서 <strong>학생 요청 빈도를 기준으로 개발 우선순위를 정하고</strong>, 식당이 직접 메뉴를 등록하도록 식단 관리 절차를 바꿨습니다. AWS SAM으로 전환해 배포 시간을 줄이고, Lambda의 첫 응답 지연에 대응해 EventBridge로 함수를 주기적으로 호출했습니다.</p>
+    <p class="cf-desc">학식과 교통 정보를 제공하는 챗봇에서 <strong>학생 요청 빈도를 기준으로 개발 우선순위를 정하고</strong>, 식당 직접 등록으로 식단 갱신 절차를 정비했습니다. AWS SAM 전환으로 배포 시간을 줄이고, EventBridge 주기 호출로 Lambda 콜드 스타트 지연을 완화했습니다.</p>
   </header>
   <div class="cf-group">
     <section class="cf-entry" id="sandol-work-01" aria-labelledby="sandol-title-01">
       <h2 id="sandol-title-01"><span class="cf-title"><span class="cf-num">01.</span> 학생 의견을 반영한 학식·교통 정보 조회 개선</span></h2>
       <ul>
-        <li>2021년 11월 1~24일 챗봇 대화 블록 호출 11,767회 중 학식 조회가 7,902회(67.2%)로 가장 높은 비중을 차지</li>
-        <li>학생이 챗봇에 남긴 의견을 접수 시각과 함께 S3에 저장하고 운영진만 조회하도록 구현. 요청이 가장 많았던 학식 조회 오류를 먼저 수정하고, 셔틀버스 시간표와 지하철 실시간 도착 정보 조회 API를 차례로 개발</li>
-        <li class="cf-result"><span class="cf-result-label">결과</span><span>운영진이 커뮤니티 게시글을 일일이 찾지 않고도 챗봇에 모인 요청을 비교해 <strong>오류 수정과 기능 추가의 우선순위를 결정</strong></span></li>
+        <li>2021년 11월 1~24일 챗봇 대화 블록 호출 11,767회 중 학식 조회가 7,902회(67.2%)로 가장 높은 비중을 차지했습니다.</li>
+        <li>학생이 챗봇에 남긴 의견을 접수 시각과 함께 S3에 저장하고 운영진만 조회하도록 구현했습니다. 요청이 가장 많았던 학식 조회 오류를 먼저 수정한 뒤, 셔틀버스 시간표와 지하철 실시간 도착 정보 조회 API를 차례로 개발했습니다.</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>운영진이 커뮤니티 게시글을 일일이 찾지 않고도 챗봇에 모인 요청을 비교해 <strong>오류 수정과 기능 추가의 우선순위를 결정</strong>할 수 있게 됐습니다.</span></li>
       </ul>
     </section>
     <section class="cf-entry" id="sandol-work-02" aria-labelledby="sandol-title-02">
       <h2 id="sandol-title-02"><span class="cf-title"><span class="cf-num">02.</span> 기사식당이 카카오톡에서 직접 식단을 등록하도록 개선</span></h2>
       <ul>
-        <li>개발팀이 메뉴를 대신 입력하면서 생긴 지연을 줄이기 위해 식당 담당자가 챗봇에서 날짜와 중식·석식 메뉴를 직접 등록하는 기능 개발</li>
-        <li>서버에서 계정별 권한을 확인하고 S3에서 해당 식당의 메뉴만 갱신하도록 구현. 식당 담당자에게 등록 과정의 불편을 직접 묻고 챗봇 이전 시 계정 변경 안내</li>
-        <li class="cf-result"><span class="cf-result-label">결과</span><span><strong>학교 주변 기사식당 3곳</strong>이 직접 등록한 메뉴를 개발팀의 재입력 없이 학생용 화면에 반영</span></li>
+        <li>개발팀이 메뉴를 대신 입력하면서 생기던 지연을 줄이기 위해, 식당 담당자가 챗봇에서 날짜와 중식·석식 메뉴를 직접 등록하는 기능을 개발했습니다.</li>
+        <li>서버에서 계정별 권한을 확인하고 S3에서 해당 식당의 메뉴만 갱신하도록 구현했습니다. 등록 과정의 불편과 요구사항을 직접 청취하고, 챗봇 이전 시 계정 변경 절차를 안내했습니다.</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span><strong>학교 주변 기사식당 3곳</strong>에서 직접 등록한 메뉴를 개발팀 재입력 없이 학생용 화면에 반영했습니다.</span></li>
       </ul>
     </section>
     <section class="cf-entry" id="sandol-work-03" aria-labelledby="sandol-title-03">
       <h2 id="sandol-title-03"><span class="cf-title"><span class="cf-num">03.</span> AWS SAM 전환과 Lambda 첫 응답 지연 대응</span></h2>
       <ul>
-        <li>Serverless Framework에서 AWS SAM으로 전환하고 GitHub Actions로 빌드·패키징·배포 자동화. 변경 사항을 배포 전에 확인할 수 있도록 SAM CLI로 로컬 검증 환경 구성</li>
-        <li>오랫동안 요청이 없으면 Lambda 실행 환경이 초기화돼 첫 응답이 늦어지는 현상 확인. 실행 환경을 재사용할 수 있도록 EventBridge로 함수를 주기적으로 호출</li>
-        <li class="cf-result"><span class="cf-result-label">결과</span><span>서버에 배포해야 확인할 수 있던 기능을 로컬에서 검증하고, <strong>배포 시간을 약 15분에서 3분으로 단축</strong></span></li>
+        <li>Serverless Framework에서 AWS SAM으로 전환하고 GitHub Actions로 빌드·패키징·배포를 자동화했습니다. 배포 전 변경 사항을 확인할 수 있도록 SAM CLI 로컬 검증 환경을 구성했습니다.</li>
+        <li>장시간 미호출 시 Lambda 실행 환경 초기화로 첫 응답이 늦어지는 현상을 확인하고, 실행 환경을 재사용할 수 있도록 EventBridge로 주기적 호출을 구성했습니다.</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>배포 전 로컬 검증으로 오류 확인 시점을 앞당기고, <strong>배포 시간을 약 15분에서 3분으로 단축</strong>했습니다.</span></li>
       </ul>
     </section>
   </div>
