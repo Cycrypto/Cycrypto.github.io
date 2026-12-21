@@ -362,6 +362,57 @@ a.case-link:hover {color:#14482f}
   #coffing :is(.cf-group-3,.cf-group-4) .cf-entry + .cf-entry {margin-top:2.9mm;padding-top:2.9mm}
   #coffing :is(.cf-group-3,.cf-group-4) h2 {margin-bottom:2.6mm}
 }
+
+/* 더이노베이터스 상세 */
+#innovators .cf-intro {padding-top:.65rem}
+#innovators h1 {margin:0;font-size:1.48rem}
+#innovators .cf-author {font-size:.94rem;color:var(--bs-secondary-color);font-weight:550;margin:.3rem 0 .8rem;text-wrap:pretty}
+#innovators .cf-desc {font-size:1.09rem;line-height:1.68;margin:0 0 1rem;text-wrap:pretty}
+#innovators .cf-desc strong {color:#194e3f}
+#innovators .cf-group {border-top:1px solid #cbded4;margin-top:1.4rem;padding-top:1.25rem}
+#innovators .cf-entry + .cf-entry {border-top:1px solid #e0e8e4;margin-top:1.22rem;padding-top:1.22rem}
+#innovators .cf-entry h2 {display:flex;align-items:baseline;gap:.65rem;line-height:1.5;font-size:1.09rem;letter-spacing:-.014em;margin:0 0 .55rem;padding:0;color:#223d34;border:none}
+#innovators .cf-title {text-wrap:pretty}
+#innovators .cf-num {color:var(--green);margin-right:.14rem}
+#innovators .cf-date {flex:none;color:var(--bs-secondary-color);font-weight:500;font-size:.86rem;white-space:nowrap;margin-left:auto;padding-left:.35rem}
+#innovators .cf-entry li {word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}
+#innovators .cf-entry li::marker {color:#62967e}
+#innovators .cf-entry li strong {color:#1b5641}
+#innovators code {background:#edf3ef;padding:.02em .18em}
+#innovators .cf-entry li.cf-result {list-style:none;display:flex;align-items:baseline;gap:.72em;margin-top:.67em;margin-left:-1.05em;padding:0;color:#253f37}
+#innovators .cf-result-label {display:inline-block;align-self:flex-start;flex:none;line-height:1.55;font-size:.85em;font-weight:700;letter-spacing:.02em;color:#16563f;background:#e4f2eb;border-radius:4px;margin-top:.12em;padding:.05em .49em}
+@media screen and (max-width:767.98px) {
+  #innovators h1 {font-size:1.24rem;text-wrap:balance}
+  #innovators .cf-author {margin-top:0}
+}
+@media screen and (max-width:600px) {
+  #innovators .cf-entry h2 {font-size:1.03rem;display:block}
+  #innovators .cf-date {display:block;padding:0;margin-top:.12rem}
+}
+@media screen and (max-width:575.98px) {
+  #innovators .cf-author {font-size:.875rem;margin-top:.1rem}
+  #innovators .cf-title {line-height:1.48}
+  #innovators .cf-entry + .cf-entry {margin-top:1rem;padding-top:1rem}
+  #innovators .cf-date {font-size:.8rem}
+  #innovators .cf-entry li.cf-result {display:block;margin-left:-1.03em}
+  #innovators .cf-result-label {margin-right:.55em;vertical-align:1px}
+}
+@media print {
+  #innovators > div:first-child,#innovators > hr {display:none!important}
+  #innovators {font-size:10.85pt;line-height:1.55}
+  #innovators .cf-intro {padding:1.5mm 0 0!important}
+  #innovators h1 {font-size:15pt;margin-bottom:0!important}
+  #innovators .cf-author {font-size:10pt;margin-bottom:2.5mm}
+  #innovators .cf-desc {font-size:11.5pt;line-height:1.51;margin-bottom:1mm}
+  #innovators .cf-date {font-size:8.5pt}
+  #innovators .cf-group {margin-top:3mm;padding-top:3mm!important}
+  #innovators .cf-entry {padding:0!important;break-inside:avoid}
+  #innovators .cf-entry h2 {font-size:11.5pt;margin-bottom:1.2mm}
+  #innovators .cf-entry + .cf-entry {margin-top:3.3mm;padding-top:3.3mm!important}
+  #innovators li+li {margin-top:1mm}
+  #innovators .cf-entry li.cf-result {margin-top:1.95mm}
+  #innovators .cf-result-label {print-color-adjust:exact}
+}
 </style>
 </head>
 <body>
@@ -735,38 +786,39 @@ a.case-link:hover {color:#14482f}
   <hr>
   <nav class="case-nav" aria-label="경력기술서 목차"><a class="theme-link" href="#coffing">Coffing</a> <a class="theme-link" href="#sandol">산돌이</a> <span class="fw-bold" aria-current="page">더이노베이터스</span> <a class="theme-link" href="#trit">오늘의이야기</a></nav>
   <hr>
-  <header class="pt-3">
-    <h1 id="heading-innovators" class="resume-section-heading mb-3">더이노베이터스 · 판례·법령 검색 및 대입 면접 컨설팅 서비스</h1>
-    <div class="d-flex flex-wrap gap-2 justify-content-between mb-3">
-      <strong>TA팀 · 인턴 연구원</strong>
-      <span class="text-muted">2025.09 – 2025.12</span>
-    </div>
-    <p class="text-muted technologies"><code>Python</code> · <code>Flask</code> · <code>Milvus</code> · <code>n8n</code> · <code>OpenAI API</code> · <code>Gemini API</code> · <code>AWS EC2</code> · <code>Docker Compose</code></p>
-    <p>판례·법령 검색 서버를 AWS EC2로 이전하고 판례 저장 배치에서 불필요한 인덱스 로딩 제거<br>학생부 분석부터 학생별 면접 질문 생성까지 자동화</p>
-    
-    
+  <header class="cf-intro">
+    <div class="cf-heading"><h1 id="heading-innovators" class="resume-section-heading">더이노베이터스 · 판례·법령 검색 및 대입 면접 컨설팅</h1></div>
+    <p class="cf-author"><strong>2025.09 – 2025.12</strong> · TA팀 · 인턴 연구원 박준하</p>
+    <p class="cf-desc">판례·법령 검색 서비스를 AWS EC2로 이전하며 <strong>4GB 서버의 메모리 제약</strong>에 맞춰 Milvus 인덱스와 저장 배치를 정비하고, 법률 답변 API 전환과 판례 PDF 요약 기능 개발을 맡았습니다. 대입 면접 컨설팅에서는 <strong>학생부 분석부터 기출 유형을 반영한 예상 질문 작성과 이력 관리까지</strong> 자동화했습니다.</p>
   </header>
-  <hr>
-  <section class="py-2"><h2 class="h6 mb-2">판례·법령 검색 · 서버 이전과 AI 답변 생성 방식 개선</h2>
-<ul>
-  <li>브라우저 로그인 세션에 의존하던 AI 답변 생성을 PM 승인 후 Gemini 공식 API로 전환</li>
-  <li>사내 서버의 네트워크 단절과 서비스 중단이 반복돼 판례·법령 검색 서비스를 AWS EC2로 이전</li>
-  <li>Python·Flask 검색 API와 배치 스케줄러를 각각 별도 컨테이너로 구성하고 Docker Compose로 배포</li>
-  <li>판례 저장과 검색 코드를 분리해 저장 배치에서 시간 초과를 일으킨 인덱스 로딩 제거</li>
-  <li>판례 PDF에서 제목과 요약을 자동 생성하고 관리자가 검토·수정한 뒤 게시할 수 있도록 구현</li>
-</ul></section>
-<section class="py-2"><h2 class="h6 mb-2">Milvus 메모리 부족 대응과 검색 품질 점검</h2>
-<ul>
-  <li>EC2(4GB)에서 HNSW 로딩 중 메모리 부족(OOM)이 발생해 Milvus 인덱스를 IVF_SQ8로 교체</li>
-  <li>동일한 평가용 쿼리셋으로 HNSW와 IVF_SQ8(<code>nlist</code>·<code>nprobe</code> <strong>9가지 조합</strong>)의 반환 문서를 비교해 검색 품질 변화 점검</li>
-  <li>EBS에 스왑 공간을 마련하고 Milvus 컨테이너의 메모리·스왑 한도 조정</li>
-</ul></section>
-<section class="py-2"><h2 class="h6 mb-2">대입 면접 컨설팅 · 학생부 분석과 예상 질문 생성 자동화</h2>
-<ul>
-  <li>n8n 웹훅으로 요청을 받아 학생부에서 주요 활동을 자동 추출</li>
-  <li>Milvus에서 전형·학과별 기출 자료를 검색해 OpenAI API로 학생별 맞춤 질문 생성</li>
-  <li>컨설턴트가 이전 문항을 조회할 수 있도록 학생별 질문과 출제 의도를 Google Sheets에 저장</li>
-</ul></section>
+  <div class="cf-group">
+    <section class="cf-entry" id="innovators-work-01" aria-labelledby="innovators-title-01">
+      <h2 id="innovators-title-01"><span class="cf-title"><span class="cf-num">01.</span> 판례·법령 검색 서버 EC2 이전 및 Milvus·저장 배치 구조 정비</span> <span class="cf-date">9월</span></h2>
+      <ul>
+        <li>사내 서버에서 네트워크 단절과 서비스 중단이 반복돼 AWS EC2로 이전. Python·Flask 검색 API와 판례 저장 배치를 별도 컨테이너로 분리해 Docker Compose로 배포</li>
+        <li>4GB EC2에서 HNSW 인덱스를 메모리에 로드할 때 OOM이 발생해 <code>IVF_SQ8</code>로 교체. <code>nlist</code>와 <code>nprobe</code>를 9가지로 조합해 동일한 질의를 실행하고, 각 조합과 기존 HNSW가 반환한 문서를 대조해 검색 결과 변화 점검</li>
+        <li>판례 저장 배치의 시간 초과 원인을 추적해 공통 초기화 코드가 저장 시에도 검색 인덱스를 포함한 전체 컬렉션을 로드하는 문제 확인. 저장과 검색의 초기화 경로 분리</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>4GB EC2에 <strong>IVF_SQ8 기반 검색 서비스 배포</strong>. 저장 배치는 검색 인덱스를 메모리에 올리지 않고 판례를 추가</span></li>
+      </ul>
+    </section>
+    <section class="cf-entry" id="innovators-work-02" aria-labelledby="innovators-title-02">
+      <h2 id="innovators-title-02"><span class="cf-title"><span class="cf-num">02.</span> 법률 답변 생성 API 전환 및 판례 PDF 요약 자동화</span> <span class="cf-date">9월</span></h2>
+      <ul>
+        <li>법률 답변을 생성하기 위해 브라우저 채팅 세션에 보내던 비공식 요청을 Gemini 2.5 Flash 공식 API 호출로 대체</li>
+        <li>관리자가 판례 PDF를 등록하거나 교체할 때 제목과 요약을 자동으로 생성하고, 게시 전 검토·수정할 수 있는 편집 기능 구현</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>법률 답변 생성에서 웹 로그인 세션 의존성 제거. 통합 테스트에서 <strong>판례 등록·수정 시 제목과 요약 생성부터 편집·저장까지</strong> 검증</span></li>
+      </ul>
+    </section>
+    <section class="cf-entry" id="innovators-work-03" aria-labelledby="innovators-title-03">
+      <h2 id="innovators-title-03"><span class="cf-title"><span class="cf-num">03.</span> 대학별 기출 유형을 반영한 학생별 면접 질문 생성 자동화</span> <span class="cf-date">10~12월</span></h2>
+      <ul>
+        <li>컨설턴트가 학생부와 대학별 기출 자료를 직접 대조하던 절차를 자동화하기 위해 백엔드와 n8n을 웹훅으로 연동</li>
+        <li>학생부 PDF에서 주요 활동을 추출하고, 지원 전형과 학과에 맞는 기출 자료를 Milvus에서 검색. 기출 문항의 맥락을 유지하기 위해 앞뒤 문단까지 함께 추출</li>
+        <li>OpenAI API로 학생의 활동과 기출 유형에 맞춰 기본 질문과 꼬리 질문을 작성. 평가 항목과 출제 의도는 문항별 메타데이터로 기록하고, 질문은 Google Sheets에 학생별로 자동 저장</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>컨설턴트가 <strong>학생별 예상 질문과 출제 의도를 한 번에 검토</strong>하고 기존 질문 이력도 조회 가능</span></li>
+      </ul>
+    </section>
+  </div>
   <hr>
   <div class="case-end">
     <a class="resume-link" href="#entry-innovators"><svg aria-hidden="true" focusable="false" class="glyph me-2 fa-arrow-left" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.2 288 416 288c17.7 0 32-14.3 32-32s-14.3-32-32-32l-306.7 0L214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg>이력서로 돌아가기</a><a class="theme-link" href="#resume">이력서 맨 위</a>
