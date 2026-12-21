@@ -161,8 +161,22 @@ a.case-link:hover {color:#14482f}
 .case-doc .metrics span,.project-metrics,.metric-date {display:inline-block;max-width:100%}
 .project-role::before {content:"· " / ""}
 .metric-date {font-size:.9em}
-.case-nav {display:flex;align-items:center;flex-wrap:wrap;gap:0 1.5rem;font-size:.97rem}
-.case-nav [aria-current] {color:var(--green)}
+/* Section links remain ordinary fragment links, including without JavaScript. */
+.case-nav {
+  display:flex;align-items:stretch;flex-wrap:wrap;gap:0 .85rem;
+  border-bottom:1px solid #dce5e0;font-size:.86rem;line-height:1.4;
+}
+.case-doc > .case-nav {margin:.45rem 0 1.15rem}
+.case-nav > a.theme-link,.case-nav > [aria-current] {
+  justify-content:center;padding:0 .4rem;margin-bottom:-1px;
+  color:#596862;font-weight:500;text-decoration:none;border-bottom:2px solid transparent;
+}
+.case-nav > a.theme-link:is(:hover,:focus-visible) {color:var(--green);border-color:#a4bfb1}
+.case-nav > [aria-current] {color:var(--green);border-color:currentColor}
+@media screen {
+  .case-doc > hr:has(+ .case-nav),.case-doc > .case-nav + hr {display:none}
+  .case-doc > hr:has(+ .case-end) {margin:1.6rem 0 .2rem;border-color:#dce5e0;opacity:1}
+}
 .case-end {display:flex;justify-content:space-between;gap:0 .75rem;flex-wrap:wrap}
 .case-end .case-nav {width:100%;margin-bottom:.5rem}
 .case-doc > div:first-child,.case-end {font-size:.95rem}
@@ -200,7 +214,9 @@ a.case-link:hover {color:#14482f}
   .resume-social-list .social-label {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
   .resume-footer .social-icon {margin:0!important}
   .resume-footer a {min-width:2.75rem;justify-content:center}
-  .case-nav {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 .75rem}
+  .case-nav {gap:0 .2rem;justify-content:space-between;font-size:clamp(.77rem,3.5vw,.85rem)}
+  .case-doc > .case-nav {margin:0 0 .9rem}
+  .case-nav > a.theme-link,.case-nav > [aria-current] {padding-inline:.1rem;min-width:2.75rem}
   .case-doc .resume-section-heading {font-size:1.22rem}
   .case-doc header > div {flex-direction:column;gap:.25rem!important}
   .case-doc > div:first-child {gap:0!important}
@@ -412,6 +428,53 @@ a.case-link:hover {color:#14482f}
   #innovators li+li {margin-top:1mm}
   #innovators .cf-entry li.cf-result {margin-top:1.95mm}
   #innovators .cf-result-label {print-color-adjust:exact}
+}
+
+/* 오늘의이야기 상세 */
+#trit .cf-intro {padding-top:.65rem}
+#trit h1 {margin:0;font-size:1.48rem}
+#trit .cf-author {font-size:.94rem;color:var(--bs-secondary-color);font-weight:550;margin:.3rem 0 .8rem;text-wrap:pretty}
+#trit .cf-desc {font-size:1.09rem;line-height:1.68;margin:0 0 1rem;text-wrap:pretty}
+#trit .cf-desc strong {color:#194e3f}
+#trit .cf-group {border-top:1px solid #cbded4;margin-top:1.4rem;padding-top:1.25rem}
+#trit .cf-entry + .cf-entry {border-top:1px solid #e0e8e4;margin-top:1.22rem;padding-top:1.22rem}
+#trit .cf-entry h2 {display:flex;align-items:baseline;gap:.65rem;line-height:1.5;font-size:1.09rem;letter-spacing:-.014em;margin:0 0 .55rem;padding:0;color:#223d34;border:none}
+#trit .cf-title {text-wrap:pretty}
+#trit .cf-num {color:var(--green);margin-right:.14rem}
+#trit .cf-entry li {word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}
+#trit .cf-entry li::marker {color:#62967e}
+#trit .cf-entry li strong {color:#1b5641}
+#trit code {background:#edf3ef;padding:.02em .18em}
+#trit .cf-entry li.cf-result {list-style:none;display:flex;align-items:baseline;gap:.72em;margin-top:.67em;margin-left:-1.05em;padding:0;color:#253f37}
+#trit .cf-result-label {display:inline-block;align-self:flex-start;flex:none;line-height:1.55;font-size:.85em;font-weight:700;letter-spacing:.02em;color:#16563f;background:#e4f2eb;border-radius:4px;margin-top:.12em;padding:.05em .49em}
+@media screen and (max-width:767.98px) {
+  #trit h1 {font-size:1.24rem;text-wrap:balance}
+  #trit .cf-author {margin-top:0}
+}
+@media screen and (max-width:600px) {
+  #trit .cf-entry h2 {font-size:1.03rem;display:block}
+}
+@media screen and (max-width:575.98px) {
+  #trit .cf-author {font-size:.875rem;margin-top:.1rem}
+  #trit .cf-title {line-height:1.48}
+  #trit .cf-entry + .cf-entry {margin-top:1rem;padding-top:1rem}
+  #trit .cf-entry li.cf-result {display:block;margin-left:-1.03em}
+  #trit .cf-result-label {margin-right:.55em;vertical-align:1px}
+}
+@media print {
+  #trit > div:first-child,#trit > hr {display:none!important}
+  #trit {font-size:10.85pt;line-height:1.55}
+  #trit .cf-intro {padding:1.5mm 0 0!important}
+  #trit h1 {font-size:15pt;margin-bottom:0!important}
+  #trit .cf-author {font-size:10pt;margin-bottom:2.5mm}
+  #trit .cf-desc {font-size:11.5pt;line-height:1.51;margin-bottom:1mm}
+  #trit .cf-group {margin-top:3mm;padding-top:3mm!important}
+  #trit .cf-entry {padding:0!important;break-inside:avoid}
+  #trit .cf-entry h2 {font-size:11.5pt;margin-bottom:1.2mm}
+  #trit .cf-entry + .cf-entry {margin-top:3.3mm;padding-top:3.3mm!important}
+  #trit li+li {margin-top:1mm}
+  #trit .cf-entry li.cf-result {margin-top:1.95mm}
+  #trit .cf-result-label {print-color-adjust:exact}
 }
 </style>
 </head>
@@ -832,36 +895,37 @@ a.case-link:hover {color:#14482f}
   <hr>
   <nav class="case-nav" aria-label="경력기술서 목차"><a class="theme-link" href="#coffing">Coffing</a> <a class="theme-link" href="#sandol">산돌이</a> <a class="theme-link" href="#innovators">더이노베이터스</a> <span class="fw-bold" aria-current="page">오늘의이야기</span></nav>
   <hr>
-  <header class="pt-3">
-    <h1 id="heading-trit" class="resume-section-heading mb-3">오늘의이야기 · 외국인 대상 한국 여행 예약 서비스 TRIT</h1>
-    <div class="d-flex flex-wrap gap-2 justify-content-between mb-3">
-      <strong>콘텐츠팀 · 백엔드 개발 인턴</strong>
-      <span class="text-muted">2025.07 – 2025.08</span>
-    </div>
-    <p class="text-muted technologies"><code>Java 17</code> · <code>Spring Boot 3.3</code> · <code>JPA</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>Liquibase</code> · <code>GitHub Actions</code></p>
-    <p>목록 조회의 N+1 문제 개선 · DB 스키마 변경 자동화와 배포 전 검증 · 쿠폰 발급 및 예약 결제 연동</p>
-    
-    
+  <header class="cf-intro">
+    <div class="cf-heading"><h1 id="heading-trit" class="resume-section-heading">오늘의이야기 · 외국인 대상 한국 여행 예약 서비스 TRIT</h1></div>
+    <p class="cf-author"><strong>2025.07 – 2025.08</strong> · 콘텐츠팀 · 백엔드 개발 인턴 박준하</p>
+    <p class="cf-desc">짧은 영상 기반의 한국 여행·체험 예약 서비스 TRIT에서 <strong>쿠폰 발급부터 예약 결제·환불 연동까지</strong> 백엔드 기능을 개발했습니다. 목록 조회에서 반복되던 쿼리를 줄이고, 테스트·운영 DB에 수동 적용하던 <strong>스키마 변경 절차를 자동화</strong>했습니다.</p>
   </header>
-  <hr>
-  <section class="py-2"><h2 class="h6 mb-2">JPA 목록 조회의 N+1 문제 개선</h2>
-<ul>
-  <li>Hibernate SQL 로그에서 목록 조회 시 항목마다 연관 데이터를 다시 조회하는 N+1 문제 확인</li>
-  <li>Fetch Join·EntityGraph로 연관 데이터를 함께 조회하고 별도로 조회하는 컬렉션의 배치 사이즈 조정</li>
-  <li>페이징 API에 DTO 프로젝션을 적용해 응답에 필요한 컬럼만 조회</li>
-</ul></section>
-<section class="py-2"><h2 class="h6 mb-2">PostgreSQL 스키마 변경과 배포 전 검증</h2>
-<ul>
-  <li>수동으로 적용하던 DB 스키마 변경을 Liquibase로 자동화하고 Context로 테스트·운영 환경 구분</li>
-  <li>배포 전에 GitHub Actions로 마이그레이션을 검증하고 버전별 변경 이력에 따라 롤백 절차 설계</li>
-</ul></section>
-<section class="py-2"><h2 class="h6 mb-2">쿠폰 발급과 예약 결제 연동</h2>
-<ul>
-  <li>Java 17·Spring Boot 3.3으로 쿠폰 발급·사용·만료 API를 개발하고 Redis로 잔여 발급 수량 관리</li>
-  <li>JPA와 PostgreSQL로 쿠폰별 사용 이력·통계 조회 기능 구현</li>
-  <li>서버에서 정액·정률 할인을 적용해 최종 결제 금액 계산</li>
-  <li>쿠폰을 사용한 예약의 취소·환불 API 개발</li>
-</ul></section>
+  <div class="cf-group">
+    <section class="cf-entry" id="trit-work-01" aria-labelledby="trit-title-01">
+      <h2 id="trit-title-01"><span class="cf-title"><span class="cf-num">01.</span> 쿠폰 발급과 체험 예약 결제 연동</span></h2>
+      <ul>
+        <li>쿠폰 발급·사용·만료와 쿠폰별 사용 이력·통계 조회 API 개발. Redis로 쿠폰별 잔여 수량을 관리하고 사용자별 중복 발급 방지</li>
+        <li>서버에서 쿠폰 유형에 따라 정액·정률 할인을 적용해 최종 결제 금액을 계산하고, 쿠폰 적용 예약의 취소·환불 API 구현</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>쿠폰 발급·중복 방지부터 결제 할인 계산, 취소·환불, 사용 이력·통계 조회까지 <strong>체험 예약용 쿠폰 백엔드 흐름 구축</strong></span></li>
+      </ul>
+    </section>
+    <section class="cf-entry" id="trit-work-02" aria-labelledby="trit-title-02">
+      <h2 id="trit-title-02"><span class="cf-title"><span class="cf-num">02.</span> JPA 목록 조회의 N+1 문제 개선</span></h2>
+      <ul>
+        <li>Hibernate SQL 로그를 분석해 목록 조회 시 항목마다 연관 데이터를 추가 조회하는 API 식별</li>
+        <li>목록에 항상 필요한 연관 데이터는 <code>Fetch Join</code>과 <code>EntityGraph</code>로 함께 조회하고, 컬렉션 연관관계는 배치 크기를 조정해 다건 묶음 조회로 전환. 페이징 API에는 응답에 필요한 컬럼만 읽도록 DTO 프로젝션 적용</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>목록 조회 시 연관 데이터에서 발생하던 <strong>항목별 N+1 추가 쿼리를 제거</strong>하고, 페이징 조회의 불필요한 컬럼 로딩 축소</span></li>
+      </ul>
+    </section>
+    <section class="cf-entry" id="trit-work-03" aria-labelledby="trit-title-03">
+      <h2 id="trit-title-03"><span class="cf-title"><span class="cf-num">03.</span> PostgreSQL 스키마 변경 자동화와 배포 전 검증</span></h2>
+      <ul>
+        <li>스키마를 변경할 때마다 개발팀이 테스트·운영 DB를 각각 수정하던 절차에 Liquibase 도입. 변경 내역을 버전별 changelog로 관리하고 Context로 환경별 적용 범위 분리</li>
+        <li>GitHub Actions에 배포 전 마이그레이션 검증 단계를 추가하고, 버전별 변경 이력을 기준으로 롤백 절차 설계</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>스키마 변경을 한 번 정의하면 <strong>배포 전 CI 검증</strong>을 거쳐 각 환경에 필요한 변경만 <strong>버전 순서대로 자동 적용</strong>되도록 정비</span></li>
+      </ul>
+    </section>
+  </div>
   <hr>
   <div class="case-end">
     <a class="resume-link" href="#entry-trit"><svg aria-hidden="true" focusable="false" class="glyph me-2 fa-arrow-left" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.2 288 416 288c17.7 0 32-14.3 32-32s-14.3-32-32-32l-306.7 0L214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg>이력서로 돌아가기</a><a class="theme-link" href="#resume">이력서 맨 위</a>
