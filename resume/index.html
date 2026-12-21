@@ -798,7 +798,7 @@ a.case-link:hover {color:#14482f}
         <li>사내 서버에서 네트워크 단절과 서비스 중단이 반복돼 AWS EC2로 이전. Python·Flask 검색 API와 판례 저장 배치를 별도 컨테이너로 분리해 Docker Compose로 배포</li>
         <li>4GB EC2에서 HNSW 인덱스를 메모리에 로드할 때 OOM이 발생해 <code>IVF_SQ8</code>로 교체. <code>nlist</code>와 <code>nprobe</code>를 9가지로 조합해 동일한 질의를 실행하고, 각 조합과 기존 HNSW가 반환한 문서를 대조해 검색 결과 변화 점검</li>
         <li>판례 저장 배치의 시간 초과 원인을 추적해 공통 초기화 코드가 저장 시에도 검색 인덱스를 포함한 전체 컬렉션을 로드하는 문제 확인. 저장과 검색의 초기화 경로 분리</li>
-        <li class="cf-result"><span class="cf-result-label">결과</span><span>4GB EC2에 <strong>IVF_SQ8 기반 검색 서비스 배포</strong>. 저장 배치는 검색 인덱스를 메모리에 올리지 않고 판례를 추가</span></li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>4GB EC2에 <strong>IVF_SQ8 기반 검색 서비스 배포</strong>. 저장 배치가 검색 인덱스를 메모리에 올리지 않고 판례를 추가하도록 개선</span></li>
       </ul>
     </section>
     <section class="cf-entry" id="innovators-work-02" aria-labelledby="innovators-title-02">
@@ -812,10 +812,10 @@ a.case-link:hover {color:#14482f}
     <section class="cf-entry" id="innovators-work-03" aria-labelledby="innovators-title-03">
       <h2 id="innovators-title-03"><span class="cf-title"><span class="cf-num">03.</span> 대학별 기출 유형을 반영한 학생별 면접 질문 생성 자동화</span> <span class="cf-date">10~12월</span></h2>
       <ul>
-        <li>컨설턴트가 학생부와 대학별 기출 자료를 직접 대조하던 절차를 자동화하기 위해 백엔드와 n8n을 웹훅으로 연동</li>
+        <li>컨설턴트가 학생부와 대학별 기출 자료를 직접 대조하던 절차를 자동화. 요청 시 워크플로가 실행되도록 백엔드와 n8n을 웹훅으로 연동</li>
         <li>학생부 PDF에서 주요 활동을 추출하고, 지원 전형과 학과에 맞는 기출 자료를 Milvus에서 검색. 기출 문항의 맥락을 유지하기 위해 앞뒤 문단까지 함께 추출</li>
-        <li>OpenAI API로 학생의 활동과 기출 유형에 맞춰 기본 질문과 꼬리 질문을 작성. 평가 항목과 출제 의도는 문항별 메타데이터로 기록하고, 질문은 Google Sheets에 학생별로 자동 저장</li>
-        <li class="cf-result"><span class="cf-result-label">결과</span><span>컨설턴트가 <strong>학생별 예상 질문과 출제 의도를 한 번에 검토</strong>하고 기존 질문 이력도 조회 가능</span></li>
+        <li>OpenAI API로 학생의 활동과 기출 유형에 맞춰 기본 질문과 꼬리 질문을 작성. 각 문항의 메타데이터에 평가 항목과 출제 의도를 기록</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>컨설턴트가 <strong>예상 질문과 출제 의도를 함께 검토</strong>하고 Google Sheets에 자동 저장된 학생별 질문 이력도 조회 가능</span></li>
       </ul>
     </section>
   </div>
