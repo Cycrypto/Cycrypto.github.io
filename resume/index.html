@@ -430,51 +430,61 @@ a.case-link:hover {color:#14482f}
   #innovators .cf-result-label {print-color-adjust:exact}
 }
 
-/* 오늘의이야기 상세 */
-#trit .cf-intro {padding-top:.65rem}
-#trit h1 {margin:0;font-size:1.48rem}
-#trit .cf-author {font-size:.94rem;color:var(--bs-secondary-color);font-weight:550;margin:.3rem 0 .8rem;text-wrap:pretty}
-#trit .cf-desc {font-size:1.09rem;line-height:1.68;margin:0 0 1rem;text-wrap:pretty}
-#trit .cf-desc strong {color:#194e3f}
-#trit .cf-group {border-top:1px solid #cbded4;margin-top:1.4rem;padding-top:1.25rem}
-#trit .cf-entry + .cf-entry {border-top:1px solid #e0e8e4;margin-top:1.22rem;padding-top:1.22rem}
-#trit .cf-entry h2 {display:flex;align-items:baseline;gap:.65rem;line-height:1.5;font-size:1.09rem;letter-spacing:-.014em;margin:0 0 .55rem;padding:0;color:#223d34;border:none}
-#trit .cf-title {text-wrap:pretty}
-#trit .cf-num {color:var(--green);margin-right:.14rem}
-#trit .cf-entry li {word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}
-#trit .cf-entry li::marker {color:#62967e}
-#trit .cf-entry li strong {color:#1b5641}
-#trit code {background:#edf3ef;padding:.02em .18em}
-#trit .cf-entry li.cf-result {list-style:none;display:flex;align-items:baseline;gap:.72em;margin-top:.67em;margin-left:-1.05em;padding:0;color:#253f37}
-#trit .cf-result-label {display:inline-block;align-self:flex-start;flex:none;line-height:1.55;font-size:.85em;font-weight:700;letter-spacing:.02em;color:#16563f;background:#e4f2eb;border-radius:4px;margin-top:.12em;padding:.05em .49em}
+/* 오늘의이야기 및 산돌이 상세 */
+:is(#trit,#sandol) .cf-intro {padding-top:.65rem}
+:is(#trit,#sandol) h1 {margin:0;font-size:1.48rem}
+:is(#trit,#sandol) .cf-author {font-size:.94rem;color:var(--bs-secondary-color);font-weight:550;margin:.3rem 0 .8rem;text-wrap:pretty}
+:is(#trit,#sandol) .cf-desc {font-size:1.09rem;line-height:1.68;margin:0 0 1rem;text-wrap:pretty}
+:is(#trit,#sandol) .cf-desc strong {color:#194e3f}
+:is(#trit,#sandol) .cf-group {border-top:1px solid #cbded4;margin-top:1.4rem;padding-top:1.25rem}
+:is(#trit,#sandol) .cf-entry + .cf-entry {border-top:1px solid #e0e8e4;margin-top:1.22rem;padding-top:1.22rem}
+:is(#trit,#sandol) .cf-entry h2 {display:flex;align-items:baseline;gap:.65rem;line-height:1.5;font-size:1.09rem;letter-spacing:-.014em;margin:0 0 .55rem;padding:0;color:#223d34;border:none}
+:is(#trit,#sandol) .cf-title {text-wrap:pretty}
+:is(#trit,#sandol) .cf-num {color:var(--green);margin-right:.14rem}
+:is(#trit,#sandol) .cf-entry li {word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}
+:is(#trit,#sandol) .cf-entry li::marker {color:#62967e}
+:is(#trit,#sandol) .cf-entry li strong {color:#1b5641}
+:is(#trit,#sandol) code {background:#edf3ef;padding:.02em .18em}
+:is(#trit,#sandol) .cf-entry li.cf-result {list-style:none;display:flex;align-items:baseline;gap:.72em;margin-top:.67em;margin-left:-1.05em;padding:0;color:#253f37}
+:is(#trit,#sandol) .cf-result-label {display:inline-block;align-self:flex-start;flex:none;line-height:1.55;font-size:.85em;font-weight:700;letter-spacing:.02em;color:#16563f;background:#e4f2eb;border-radius:4px;margin-top:.12em;padding:.05em .49em}
 @media screen and (max-width:767.98px) {
-  #trit h1 {font-size:1.24rem;text-wrap:balance}
-  #trit .cf-author {margin-top:0}
+  :is(#trit,#sandol) h1 {font-size:1.24rem;text-wrap:balance}
+  :is(#trit,#sandol) .cf-author {margin-top:0}
 }
 @media screen and (max-width:600px) {
-  #trit .cf-entry h2 {font-size:1.03rem;display:block}
+  :is(#trit,#sandol) .cf-entry h2 {font-size:1.03rem;display:block}
 }
 @media screen and (max-width:575.98px) {
-  #trit .cf-author {font-size:.875rem;margin-top:.1rem}
-  #trit .cf-title {line-height:1.48}
-  #trit .cf-entry + .cf-entry {margin-top:1rem;padding-top:1rem}
-  #trit .cf-entry li.cf-result {display:block;margin-left:-1.03em}
-  #trit .cf-result-label {margin-right:.55em;vertical-align:1px}
+  :is(#trit,#sandol) .cf-author {font-size:.875rem;margin-top:.1rem}
+  :is(#trit,#sandol) .cf-title {line-height:1.48}
+  :is(#trit,#sandol) .cf-entry + .cf-entry {margin-top:1rem;padding-top:1rem}
+  :is(#trit,#sandol) .cf-entry li.cf-result {display:block;margin-left:-1.03em}
+  :is(#trit,#sandol) .cf-result-label {margin-right:.55em;vertical-align:1px}
 }
 @media print {
-  #trit > div:first-child,#trit > hr {display:none!important}
-  #trit {font-size:10.85pt;line-height:1.55}
-  #trit .cf-intro {padding:1.5mm 0 0!important}
-  #trit h1 {font-size:15pt;margin-bottom:0!important}
-  #trit .cf-author {font-size:10pt;margin-bottom:2.5mm}
-  #trit .cf-desc {font-size:11.5pt;line-height:1.51;margin-bottom:1mm}
-  #trit .cf-group {margin-top:3mm;padding-top:3mm!important}
-  #trit .cf-entry {padding:0!important;break-inside:avoid}
-  #trit .cf-entry h2 {font-size:11.5pt;margin-bottom:1.2mm}
-  #trit .cf-entry + .cf-entry {margin-top:3.3mm;padding-top:3.3mm!important}
-  #trit li+li {margin-top:1mm}
-  #trit .cf-entry li.cf-result {margin-top:1.95mm}
-  #trit .cf-result-label {print-color-adjust:exact}
+  :is(#trit,#sandol) > div:first-child,:is(#trit,#sandol) > hr {display:none!important}
+  :is(#trit,#sandol) {font-size:10.85pt;line-height:1.55}
+  :is(#trit,#sandol) .cf-intro {padding:1.5mm 0 0!important}
+  :is(#trit,#sandol) h1 {font-size:15pt;margin-bottom:0!important}
+  :is(#trit,#sandol) .cf-author {font-size:10pt;margin-bottom:2.5mm}
+  :is(#trit,#sandol) .cf-desc {font-size:11.5pt;line-height:1.51;margin-bottom:1mm}
+  :is(#trit,#sandol) .cf-group {margin-top:3mm;padding-top:3mm!important}
+  :is(#trit,#sandol) .cf-entry {padding:0!important;break-inside:avoid}
+  :is(#trit,#sandol) .cf-entry h2 {font-size:11.5pt;margin-bottom:1.2mm}
+  :is(#trit,#sandol) .cf-entry + .cf-entry {margin-top:3.3mm;padding-top:3.3mm!important}
+  :is(#trit,#sandol) li+li {margin-top:1mm}
+  :is(#trit,#sandol) .cf-entry li.cf-result {margin-top:1.95mm}
+  :is(#trit,#sandol) .cf-result-label {print-color-adjust:exact}
+}
+
+#sandol .cf-heading {display:flex;align-items:center;justify-content:space-between;gap:.25rem 1rem;flex-wrap:wrap}
+#sandol .sandol-links {display:inline-flex;gap:1rem;font-size:.88rem}
+#sandol .cf-author span {display:inline-block}
+@media screen and (max-width:767.98px) {
+  #sandol .cf-heading {display:block}
+}
+@media print {
+  #sandol .sandol-links {display:none}
 }
 </style>
 </head>
@@ -803,39 +813,40 @@ a.case-link:hover {color:#14482f}
   <hr>
   <nav class="case-nav" aria-label="경력기술서 목차"><a class="theme-link" href="#coffing">Coffing</a> <span class="fw-bold" aria-current="page">산돌이</span> <a class="theme-link" href="#innovators">더이노베이터스</a> <a class="theme-link" href="#trit">오늘의이야기</a></nav>
   <hr>
-  <header class="pt-3">
-    <h1 id="heading-sandol" class="resume-section-heading mb-3">산돌이 · 교내 생활 정보를 제공하는 카카오톡 챗봇</h1>
-    <div class="d-flex flex-wrap gap-2 justify-content-between mb-3">
-      <strong>6인 팀 · 백엔드 개발 및 팀장</strong>
-      <span class="text-muted">2021.11 – 2024.12</span>
+  <header class="cf-intro">
+    <div class="cf-heading">
+      <h1 id="heading-sandol" class="resume-section-heading">산돌이 · 교내 생활 정보를 제공하는 카카오톡 챗봇</h1>
+      <div class="sandol-links"><a class="theme-link" href="https://pf.kakao.com/_pRxlZxb" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">카카오톡 채널<svg aria-hidden="true" focusable="false" class="glyph diagonal fa-arrow-up-right-from-square" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3l0 82.7c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 32C35.8 32 0 67.8 0 112L0 432c0 44.2 35.8 80 80 80l320 0c44.2 0 80-35.8 80-80l0-112c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 112c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-320c0-8.8 7.2-16 16-16l112 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 32z"/></svg></a> <a class="theme-link" href="https://github.com/teamSANDOL" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">GitHub<svg aria-hidden="true" focusable="false" class="glyph diagonal fa-arrow-up-right-from-square" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3l0 82.7c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 32C35.8 32 0 67.8 0 112L0 432c0 44.2 35.8 80 80 80l320 0c44.2 0 80-35.8 80-80l0-112c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 112c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-320c0-8.8 7.2-16 16-16l112 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 32z"/></svg></a></div>
     </div>
-    <p class="text-muted technologies"><code>Python</code> · <code>Flask</code> · <code>AWS Lambda</code> · <code>Amazon EventBridge</code> · <code>AWS SAM</code></p>
-    <p>카카오톡 채널 누적 친구 약 <strong>7,000명</strong></p>
-    <a class="theme-link" href="https://pf.kakao.com/_pRxlZxb" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">카카오톡 채널<svg aria-hidden="true" focusable="false" class="glyph diagonal fa-arrow-up-right-from-square" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3l0 82.7c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 32C35.8 32 0 67.8 0 112L0 432c0 44.2 35.8 80 80 80l320 0c44.2 0 80-35.8 80-80l0-112c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 112c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-320c0-8.8 7.2-16 16-16l112 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 32z"/></svg></a>
-     · <a class="theme-link" href="https://github.com/teamSANDOL" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab">GitHub<svg aria-hidden="true" focusable="false" class="glyph diagonal fa-arrow-up-right-from-square" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3l0 82.7c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 32C35.8 32 0 67.8 0 112L0 432c0 44.2 35.8 80 80 80l320 0c44.2 0 80-35.8 80-80l0-112c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 112c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-320c0-8.8 7.2-16 16-16l112 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 32z"/></svg></a>
+    <p class="cf-author"><strong>2021.11 – 2024.12</strong> · 6인 팀 · <span>백엔드 개발 및 팀장 박준하</span> <span>· 누적 친구 약 <strong>7,000명</strong></span></p>
+    <p class="cf-desc">학식과 교통 정보를 제공하는 챗봇에서 <strong>학생 요청 빈도를 기준으로 개발 우선순위를 정하고</strong>, 식당이 직접 메뉴를 등록하도록 식단 관리 절차를 바꿨습니다. AWS SAM으로 전환해 배포 시간을 줄이고, Lambda의 첫 응답 지연에 대응해 EventBridge로 함수를 주기적으로 호출했습니다.</p>
   </header>
-  <hr>
-  <section class="py-2"><h2 class="h6 mb-2">학식·교통 정보 조회 API 개발</h2>
-<ul>
-  <li>여러 곳에 흩어진 학식과 교통 정보를 카카오톡에서 확인할 수 있도록 Python·Flask로 조회 API를 개발하고 AWS Lambda에 배포</li>
-  <li>학식과 주변 식당의 식단, 셔틀버스 시간표, 지하철 실시간 도착 정보, 교내 편의시설 조회 기능 구현</li>
-</ul></section>
-<section class="py-2"><h2 class="h6 mb-2">첫 요청의 응답 지연과 배포 시간 개선</h2>
-<ul>
-  <li>한동안 요청이 없을 때 Lambda 실행 환경이 초기화되면서 첫 응답이 늦어지는 현상 확인</li>
-  <li>기존 워밍업 플러그인을 EventBridge 주기 호출로 교체해 Lambda 실행 환경 재사용 유도</li>
-  <li>Serverless Framework에서 AWS SAM으로 전환한 뒤 배포 시간이 <strong>약 15분에서 3분으로 감소</strong></li>
-  <li>배포 전에 변경 사항을 확인할 수 있도록 SAM CLI로 로컬 검증 절차 마련</li>
-</ul></section>
-<section class="py-2"><h2 class="h6 mb-2">학생 요청에 따른 기능 개선</h2>
-<ul>
-  <li>학생 커뮤니티를 일일이 확인해야 했던 불편을 줄이기 위해 챗봇에 의견을 남기고 저장하는 기능 추가</li>
-  <li>접수 빈도가 가장 높았던 학식 조회 오류를 먼저 수정하고 셔틀버스 시간표와 지하철 도착 정보 순으로 기능 추가</li>
-</ul></section>
-<section class="py-2"><h2 class="h6 mb-2">식단 등록 절차 개선</h2>
-<ul>
-  <li>식당에서 식단을 보내면 개발팀이 대신 입력하던 방식에서 갱신 지연이 발생해 식당 주인이 직접 식단을 등록할 수 있는 화면 개발</li>
-</ul></section>
+  <div class="cf-group">
+    <section class="cf-entry" id="sandol-work-01" aria-labelledby="sandol-title-01">
+      <h2 id="sandol-title-01"><span class="cf-title"><span class="cf-num">01.</span> 학생 의견을 반영한 학식·교통 정보 조회 개선</span></h2>
+      <ul>
+        <li>2021년 11월 1~24일 챗봇 대화 블록 호출 11,767회 중 학식 조회가 7,902회(67.2%)로 가장 높은 비중을 차지</li>
+        <li>학생이 챗봇에 남긴 의견을 접수 시각과 함께 S3에 저장하고 운영진만 조회하도록 구현. 요청이 가장 많았던 학식 조회 오류를 먼저 수정하고, 셔틀버스 시간표와 지하철 실시간 도착 정보 조회 API를 차례로 개발</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>운영진이 커뮤니티 게시글을 일일이 찾지 않고도 챗봇에 모인 요청을 비교해 <strong>오류 수정과 기능 추가의 우선순위를 결정</strong></span></li>
+      </ul>
+    </section>
+    <section class="cf-entry" id="sandol-work-02" aria-labelledby="sandol-title-02">
+      <h2 id="sandol-title-02"><span class="cf-title"><span class="cf-num">02.</span> 기사식당이 카카오톡에서 직접 식단을 등록하도록 개선</span></h2>
+      <ul>
+        <li>개발팀이 메뉴를 대신 입력하면서 생긴 지연을 줄이기 위해 식당 담당자가 챗봇에서 날짜와 중식·석식 메뉴를 직접 등록하는 기능 개발</li>
+        <li>서버에서 계정별 권한을 확인하고 S3에서 해당 식당의 메뉴만 갱신하도록 구현. 식당 담당자에게 등록 과정의 불편을 직접 묻고 챗봇 이전 시 계정 변경 안내</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span><strong>학교 주변 기사식당 3곳</strong>이 직접 등록한 메뉴를 개발팀의 재입력 없이 학생용 화면에 반영</span></li>
+      </ul>
+    </section>
+    <section class="cf-entry" id="sandol-work-03" aria-labelledby="sandol-title-03">
+      <h2 id="sandol-title-03"><span class="cf-title"><span class="cf-num">03.</span> AWS SAM 전환과 Lambda 첫 응답 지연 대응</span></h2>
+      <ul>
+        <li>Serverless Framework에서 AWS SAM으로 전환하고 GitHub Actions로 빌드·패키징·배포 자동화. 변경 사항을 배포 전에 확인할 수 있도록 SAM CLI로 로컬 검증 환경 구성</li>
+        <li>오랫동안 요청이 없으면 Lambda 실행 환경이 초기화돼 첫 응답이 늦어지는 현상 확인. 실행 환경을 재사용할 수 있도록 EventBridge로 함수를 주기적으로 호출</li>
+        <li class="cf-result"><span class="cf-result-label">결과</span><span>서버에 배포해야 확인할 수 있던 기능을 로컬에서 검증하고, <strong>배포 시간을 약 15분에서 3분으로 단축</strong></span></li>
+      </ul>
+    </section>
+  </div>
   <hr>
   <div class="case-end">
     <a class="resume-link" href="#entry-sandol"><svg aria-hidden="true" focusable="false" class="glyph me-2 fa-arrow-left" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.2 288 416 288c17.7 0 32-14.3 32-32s-14.3-32-32-32l-306.7 0L214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg>이력서로 돌아가기</a><a class="theme-link" href="#resume">이력서 맨 위</a>
