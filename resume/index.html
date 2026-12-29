@@ -581,10 +581,10 @@ a.case-link:hover {color:#14482f}
     <div class="item-content">
       <p class="mb-2">분위기 기반 카페 탐색 서비스 · 리뷰 검색(RAG)과 사진 기반 추천<br><span class="role-line">팀장(3인 팀) · 서비스 기획·출시, <strong>ETL 파이프라인 중심의 백엔드 개발</strong></span> <span class="project-metrics"><span class="separator">· </span><span title="12/13 누적 기준 Google Play 새 사용자 3,847명과 App Store 최초 다운로드 184건의 합계">스토어 신규 유입 <strong>4,031건</strong></span></span></p>
       <ul>
-        <li>기능별 기대 효과와 개발 공수를 기준으로 원두 비교는 후순위로 두고 카페 탐색에 집중. <strong>10월에 웹·iOS·Android 출시</strong></li>
+        <li>기대 효과와 개발 공수를 기준으로 MVP 범위를 설정함. <strong>기획 한 달 만에 웹·iOS·Android 출시</strong></li>
         <li>전체 리뷰를 다시 분석하지 않도록 본문이 바뀐 리뷰와 갱신할 항목만 선별하는 <strong>증분 ETL 파이프라인</strong> 개발</li>
         <li>지도 검색 API에서 전국 범위로 필터를 적용하면 응답이 늦어져 PostgreSQL이 지도 범위에 맞춰 실행 계획을 다시 세우도록 설정. 카페 후보 조회 시간을 <strong>573ms에서 27ms로 단축</strong></li>
-        <li>검색 제안이 뜨기 전에 버튼을 누르면 AI 검색이 실행된다는 제보 확인. 검색 버튼은 일반 검색으로 바꾸고 AI 검색은 제안 목록으로 옮겨 <strong>당일 iOS·Android에 배포</strong></li>
+        <li>검색 시 일반 검색과 AI 검색이 붙어 있어 사용하기 불편하다는 피드백을 수용하여 검색 버튼은 일반 검색으로 바꾸고, AI 검색은 제안 목록으로 옮겨 <strong>당일 iOS·Android에 배포</strong></li>
       </ul>
     </div>
   </div>
@@ -760,7 +760,7 @@ a.case-link:hover {color:#14482f}
       <ul>
         <li>앱을 재설치하지 않고 화면을 업데이트하도록 팀과 무선 배포(OTA) 방식 설계. 앱 버전과 빌드가 일치할 때만 적용하고 30초 안에 실행되지 않으면 이전 버전으로 복구</li>
         <li>iOS 배포 전 설정과 서명 검증 키를 검사하는 절차를 추가하고 운영 배포 담당</li>
-        <li>검색 제안이 뜨기 전에 버튼을 누르면 AI 검색이 실행된다는 제보를 받아 버튼은 일반 검색으로 바꾸고, 제안 목록에 ‘AI 검색으로 찾기’ 항목을 추가</li>
+        <li>검색 시 일반 검색과 AI 검색이 붙어 있어 사용하기 불편하다는 피드백을 수용하여 검색 버튼은 일반 검색으로 바꾸고, 제안 목록에 ‘AI 검색으로 찾기’ 항목을 추가</li>
         <li class="cf-result"><span class="cf-result-label">결과</span><span>운영 환경에 <strong>OTA 번들 57개</strong> 배포. 검색 경로를 분리한 수정본은 <strong>제보 당일 iOS·Android에 반영</strong></span></li>
       </ul>
     </div>
